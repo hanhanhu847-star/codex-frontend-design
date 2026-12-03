@@ -4,11 +4,13 @@
 
 **暮色樱花五重塔**　[下载交互范例 ZIP](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/examples/sakura.zip) · [查看设计提示词](codex-frontend-design/references/sakura.md)
 
+> **提示词转载说明**　三份 Three.js 场景提示词转载整理自 B 站 UP 主 **Claude大小姐的日记本** 在《为什么同一个 AI，别人做的 3D 像电影……》（标题节选）下的置顶评论。仓库中的 HTML 是根据这些提示词制作的独立实现。 [查看全部视频与项目出处](codex-frontend-design/references/sources.md)
+
 打开庭院，先看朱桥下的倒影。拖动视角绕过垂樱，再按 `C` 交还镜头。留意塔窗的暖光怎样穿过枝叶，浅粉色花瓣仍能看清纹理。
 
 **codex前端设计** 是一套中文 Codex 技能。它从 13 份专题中按需选择方法，帮助你整理页面层次、修正交互跳变、逐帧分析动效，或制作可离线运行的三维场景。
 
-**作者** [hanhanhu847-star](https://github.com/hanhanhu847-star) · [下载技能 ZIP](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/downloads/codex-frontend-design.zip) · [浏览技能入口](codex-frontend-design/SKILL.md) · [范例与改写练习](examples/README.md)
+**技能整理与维护** [hanhanhu847-star](https://github.com/hanhanhu847-star) · [下载技能 ZIP](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/downloads/codex-frontend-design.zip) · [浏览技能入口](codex-frontend-design/SKILL.md) · [范例与改写练习](examples/README.md)
 
 ## 再看两个场景
 
@@ -19,6 +21,8 @@
 | [下载峡湾 ZIP](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/examples/fjord.zip) · [设计提示词](codex-frontend-design/references/fjord.md) | [下载怒海 ZIP](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/examples/clipper.zip) · [设计提示词](codex-frontend-design/references/clipper.md) |
 
 三个范例各自包含一份完整 HTML，已内嵌 Three.js r186 和场景代码。**解压后双击 HTML**，使用支持 WebGL 2 的浏览器即可离线观赏，无需先安装技能。点击上方图片也可下载对应范例。
+
+如果单独下载较慢，可[一次下载整个仓库](https://codeload.github.com/hanhanhu847-star/codex-frontend-design/zip/refs/heads/main)。解压后在 `examples/` 中选取场景 ZIP，技能安装包在 `downloads/` 中。
 
 鼠标拖动旋转，滚轮缩放。按空格暂停或继续，`C` 切换自动运镜和自由观察，`R` 回到起幅，`F` 切换全屏。
 
@@ -52,6 +56,8 @@
 > $codex-frontend-design 做一个可离线打开的极夜峡湾单文件 HTML。镜头从碎冰间掠过，船灯和极光分别控制辉光。检查竖屏构图、船体起伏和手动接管镜头。
 
 ## 专题索引
+
+[转载与致谢](codex-frontend-design/references/sources.md) 收录三份场景提示词的来源、18 条 B 站视频与相关项目链接。
 
 | 任务 | 按需阅读 |
 | --- | --- |
