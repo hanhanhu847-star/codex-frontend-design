@@ -1,10 +1,28 @@
 # codex前端设计
 
-一套面向 Codex 的中文前端设计技能。它根据当前任务，从 13 份专题中选择相关做法，帮助你设计页面、修正交互跳变、拆解参考片，或制作 Three.js 场景。
+[![暮色樱花五重塔。粉樱从左侧探入，朱桥横跨锦鲤池，塔窗与新月映在水中。](examples/sakura.jpg)](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/examples/sakura.zip)
 
-**作者** [hanhanhu847-star](https://github.com/hanhanhu847-star) · [下载技能 ZIP](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/downloads/codex-frontend-design.zip) · [浏览技能入口](codex-frontend-design/SKILL.md)
+**暮色樱花五重塔**　[下载交互范例 ZIP](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/examples/sakura.zip) · [查看设计提示词](codex-frontend-design/references/sakura.md)
 
-## 安装
+打开庭院，先看朱桥下的倒影。拖动视角绕过垂樱，再按 `C` 交还镜头。留意塔窗的暖光怎样穿过枝叶，浅粉色花瓣仍能看清纹理。
+
+**codex前端设计** 是一套中文 Codex 技能。它从 13 份专题中按需选择方法，帮助你整理页面层次、修正交互跳变、逐帧分析动效，或制作可离线运行的三维场景。
+
+**作者** [hanhanhu847-star](https://github.com/hanhanhu847-star) · [下载技能 ZIP](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/downloads/codex-frontend-design.zip) · [浏览技能入口](codex-frontend-design/SKILL.md) · [范例与改写练习](examples/README.md)
+
+## 再看两个场景
+
+| 极夜峡湾与北极光探险船 | 黄金时刻怒海三桅古帆船 |
+| :--- | :--- |
+| [![极光下穿过蓝色冰崖的双桅船](examples/fjord.jpg)](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/examples/fjord.zip) | [![橙金色落日下越过青绿浪峰的三桅船](examples/clipper.jpg)](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/examples/clipper.zip) |
+| 跟随船头提灯，观察冰壁、极光和水中碎光的亮度差。 | 镜头从浪峰升起，观察船身横摇时桅顶的留白和帆间的日光。 |
+| [下载峡湾 ZIP](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/examples/fjord.zip) · [设计提示词](codex-frontend-design/references/fjord.md) | [下载怒海 ZIP](https://github.com/hanhanhu847-star/codex-frontend-design/raw/refs/heads/main/examples/clipper.zip) · [设计提示词](codex-frontend-design/references/clipper.md) |
+
+三个范例各自包含一份完整 HTML，已内嵌 Three.js r186 和场景代码。**解压后双击 HTML**，使用支持 WebGL 2 的浏览器即可离线观赏，无需先安装技能。点击上方图片也可下载对应范例。
+
+鼠标拖动旋转，滚轮缩放。按空格暂停或继续，`C` 切换自动运镜和自由观察，`R` 回到起幅，`F` 切换全屏。
+
+## 安装技能
 
 把下面这句话发给 Codex 即可请求安装。
 
@@ -19,7 +37,7 @@
 
 自定义了 `CODEX_HOME` 时，用该目录下的 `skills`。重启 Codex，在新对话里输入 `$codex-frontend-design`。也可以直接描述需求，由 Codex 根据任务匹配。
 
-## 试一试
+## 在自己的项目里试一试
 
 **改进日常界面**
 
@@ -43,7 +61,7 @@
 | 创意开发 | [交互特效与流体](codex-frontend-design/references/effects.md) · [素材库与科学配图](codex-frontend-design/references/library.md) |
 | 三维摄影 | [WebGL 管线与镜头](codex-frontend-design/references/webgl.md) · [暮色樱花五重塔](codex-frontend-design/references/sakura.md) · [极夜峡湾](codex-frontend-design/references/fjord.md) · [怒海三桅船](codex-frontend-design/references/clipper.md) |
 
-三个三维专题提供制作提示词、参数和验收办法，可用来生成自己的场景。参考片、私人照片和完整场景成片由使用者按需另备。
+技能安装包只包含设计指南、配置和逐帧工具。上方三个场景可分别下载；分析自己的参考片时，请另行提供有权使用的素材。
 
 ## 可选的逐帧工具
 
