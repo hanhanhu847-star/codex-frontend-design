@@ -1,0 +1,6 @@
+interface:
+  display_name: "codex前端设计"
+  short_description: "按任务选用中文排版、交互动效、参考复刻与电影级三维场景经验"
+  default_prompt: "请用 $codex-frontend-design 根据当前项目和目标挑选相关做法，完成前端设计并实际检查关键画面与交互。"
+policy:
+  allow_implicit_invocation: true
